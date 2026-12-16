@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机械结构类专利代理人 · 面试题目复习（初试 + 复试）</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+/* ===== 基础 ===== */
+:root{
+  --paper:#f6f5f1;
+  --card:#ffffff;
+  --ink:#1c2430;
+  --ink-2:#485462;
+  --ink-3:#7d8895;
+  --line:#e3e0d8;
+  --blue:#24455f;
+  --blue-soft:#eaf0f4;
+  --copper:#a85a2c;
+  --copper-soft:#fbf0e8;
+  --green:#2e6b52;
+  --green-soft:#e9f2ed;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:96px}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-weight:400; line-height:1.85; font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:"Noto Serif SC","Songti SC",serif; line-height:1.4; margin:0}
+p{margin:0 0 14px}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+/* ===== 顶部标题 ===== */
+header.top{
+  background:
+    radial-gradient(900px 320px at 12% -30%, rgba(36,69,95,.10), transparent 70%),
+    radial-gradient(700px 300px at 95% 0%, rgba(168,90,44,.10), transparent 70%),
+    #fffdf9;
+  border-bottom:1px solid var(--line);
+}
+.top-inner{padding:46px 0 34px}
+.eyebrow{
+  display:inline-block;font-size:12.5px;letter-spacing:.16em;color:var(--copper);
+  border:1px solid rgba(168,90,44,.35);border-radius:999px;padding:4px 12px;margin-bottom:16px;
+}
+header.top h1{font-size:clamp(24px,3.4vw,34px);font-weight:900;letter-spacing:.01em}
+header.top h1 span{color:var(--blue)}
+.sub{margin-top:10px;color:var(--ink-2);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{
+  font-size:13px;color:var(--ink-2);background:#fff;border:1px solid var(--line);
+  border-radius:8px;padding:5px 11px;
+}
+.chip b{color:var(--ink);font-weight:500}
+
+/* ===== 导航 ===== */
+nav.bar{
+  position:sticky;top:0;z-index:50;background:rgba(246,245,241,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+nav.bar .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:0;padding-bottom:0}
+nav.bar a{
+  flex:0 0 auto;text-decoration:none;color:var(--ink-2);font-size:14px;
+  padding:13px 13px;border-bottom:2px solid transparent;white-space:nowrap;
+}
+nav.bar a:hover{color:var(--blue);border-bottom-color:rgba(36,69,95,.35)}
+
+/* ===== 区块 ===== */
+section{padding:44px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.sec-num{
+  font-family:"Noto Serif SC",serif;font-size:13px;color:#fff;background:var(--blue);
+  border-radius:6px;padding:3px 9px;letter-spacing:.08em;
+}
+.sec-head h2{font-size:23px;font-weight:700}
+.sec-desc{color:var(--ink-3);font-size:14px;margin:0 0 22px}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;margin-bottom:18px;
+}
+.card.tight{padding:18px 20px}
+.card h3{font-size:17px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:9px}
+.card h3 i{font-style:normal;font-size:12px;font-weight:500;color:var(--blue);
+  background:var(--blue-soft);border-radius:5px;padding:2px 8px;font-family:"Noto Sans SC",sans-serif}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+
+/* ===== 题目原文 ===== */
+.quote{
+  background:#fbfaf6;border-left:3px solid var(--copper);border-radius:0 10px 10px 0;
+  padding:14px 18px;margin:0 0 16px;color:var(--ink-2);font-size:14.5px;
+}
+.quote b{color:var(--ink)}
+.quote ol,.quote ul{margin:8px 0 0;padding-left:22px}
+.quote li{margin:4px 0}
+
+/* ===== 图 ===== */
+figure{margin:0}
+.figs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:820px){.figs{grid-template-columns:1fr}}
+figure.shot{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin:0;
+}
+figure.shot img{
+  width:100%;height:auto;display:block;border-radius:6px;background:#fff;
+}
+figure.shot figcaption{
+  font-size:13px;color:var(--ink-2);margin-top:10px;line-height:1.7;
+}
+figure.shot figcaption b{color:var(--ink)}
+.tag{
+  display:inline-block;font-size:11.5px;color:var(--copper);background:var(--copper-soft);
+  border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:1px;
+}
+
+/* ===== 列表 ===== */
+ul.dot{margin:6px 0 14px;padding-left:20px}
+ul.dot li{margin:7px 0}
+ol.num{margin:6px 0 14px;padding-left:22px}
+ol.num li{margin:8px 0}
+.key{background:linear-gradient(transparent 62%, rgba(168,90,44,.20) 62%);font-weight:500}
+
+/* ===== 折叠问答 ===== */
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;
+  overflow:hidden;
+}
+details.qa[open]{border-color:rgba(36,69,95,.28);box-shadow:0 2px 14px rgba(36,69,95,.06)}
+details.qa summary{
+  cursor:pointer;list-style:none;padding:14px 18px;font-size:15px;font-weight:500;
+  display:flex;gap:10px;align-items:flex-start;color:var(--ink);
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary .qmark{
+  flex:0 0 auto;font-family:"Noto Serif SC",serif;font-size:12px;color:#fff;background:var(--ink-3);
+  border-radius:5px;padding:1px 7px;margin-top:3px;
+}
+details.qa[open] summary .qmark{background:var(--blue)}
+details.qa summary::after{
+  content:"展开";flex:0 0 auto;margin-left:auto;font-size:12.5px;color:var(--ink-3);
+  font-family:"Noto Sans SC",sans-serif;
+}
+details.qa[open] summary::after{content:"收起"}
+.qa-body{
+  padding:2px 18px 16px 46px;font-size:14.5px;color:var(--ink-2);
+}
+.qa-body ul{margin:6px 0;padding-left:18px}
+.qa-body li{margin:5px 0}
+.qa-body .lead{color:var(--ink);font-weight:500}
+@media(max-width:600px){.qa-body{padding-left:20px}}
+
+/* ===== 表格 ===== */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:720px}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:#f3f1ea;font-weight:500;color:var(--ink);font-size:13.5px;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+td.dim{color:var(--ink);font-weight:500;background:#fcfbf7;white-space:nowrap}
+td span{display:inline}
+
+/* ===== 提示条 ===== */
+.note{
+  display:flex;gap:12px;background:var(--green-soft);border:1px solid rgba(46,107,82,.22);
+  border-radius:12px;padding:14px 18px;margin:0 0 16px;font-size:14.5px;color:#234f3d;
+}
+.note.warn{background:var(--copper-soft);border-color:rgba(168,90,44,.24);color:#7c3f1c}
+.note .ico{font-weight:700}
+.note p{margin:0}
+.note p+p{margin-top:6px}
+
+/* ===== 速记 ===== */
+.memo{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+}
+.memo .lbl{font-size:12.5px;color:var(--ink-3);letter-spacing:.06em;margin-bottom:8px}
+.memo .val{font-family:"Noto Serif SC",serif;font-size:20px;color:var(--blue);font-weight:700;line-height:1.5}
+.memo .val small{display:block;font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--ink-2);
+  font-weight:400;margin-top:6px;line-height:1.7}
+
+/* ===== 自测 ===== */
+.check{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 6px;margin-bottom:14px}
+.check-row{
+  display:flex;gap:12px;align-items:flex-start;padding:10px 14px;border-radius:8px;
+  cursor:pointer;font-size:14.5px;
+}
+.check-row:hover{background:#faf9f5}
+.check-row input{
+  margin-top:5px;width:17px;height:17px;flex:0 0 auto;accent-color:var(--blue);cursor:pointer;
+}
+.check-row.done span.txt{color:var(--ink-3);text-decoration:line-through}
+.check-row span.txt{flex:1}
+.progress-line{
+  display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:13.5px;color:var(--ink-2);
+}
+.progress-line .bar{flex:1;height:7px;background:#e8e5dd;border-radius:99px;overflow:hidden}
+.progress-line .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),#4c7f9e);transition:width .35s}
+.progress-line b{font-family:"Noto Serif SC",serif;color:var(--blue);font-size:16px}
+
+footer{
+  margin-top:50px;border-top:1px solid var(--line);padding:26px 0 44px;
+  font-size:13px;color:var(--ink-3);
+}
+@media print{
+  nav.bar{display:none}
+  body{background:#fff}
+  details.qa{border:none;border-bottom:1px solid #ddd}
+  details.qa .qa-body{display:block !important}
+  section{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部 ===== -->
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="eyebrow">面试专项复习 · 逐题复盘</div>
+    <h1>机械结构类专利代理人 · <span>初试 / 复试 考题复盘</span></h1>
+    <p class="sub">面试要求「对初试和复试的题目进行详细提问」——先看清原题，再把自己的答案重新讲一遍，最后练被追问。</p>
+    <div class="chips">
+      <div class="chip">公司 <b>苏州七星天专利运营管理</b></div>
+      <div class="chip">岗位 <b>机械结构类专利代理人</b></div>
+      <div class="chip">地点 <b>成都 · 双流 · 天府新区</b></div>
+      <div class="chip">薪资 <b>7–12K · 14薪</b></div>
+      <div class="chip">面试人 <b>何欣宇</b></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 导航 ===== -->
+<nav class="bar">
+  <div class="wrap">
+    <a href="#map">三场考题地图</a>
+    <a href="#t1">初试 · 结构图</a>
+    <a href="#t2">复试一 · 曲柄滑块</a>
+    <a href="#t3">复试二 · 光圈快门</a>
+    <a href="#ask">追问演练</a>
+    <a href="#memo">30 秒速记</a>
+    <a href="#selfcheck">自测清单</a>
+  </div>
+</nav>
+
+<!-- ===== 一、考题地图 ===== -->
+<section id="map">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>三场考题地图</h2></div>
+    <p class="sec-desc">三道题各考一件事：读图造结构、审交底写说明书、比结构论证创造性。</p>
+
+    <div class="grid3">
+      <div class="card tight">
+        <h3>初试<i>画图</i></h3>
+        <p style="font-size:14.5px;margin-bottom:8px">转盘式收纳盒：画出<b>凸条 71 与旋转盘 1 的装配关系</b>，要同时表达「固定」和「能沿径向抽出」。</p>
+        <p style="font-size:13.5px;color:var(--ink-3);margin:0">交付：PDF / JPG，不纠结真实尺寸</p>
+      </div>
+      <div class="card tight">
+        <h3>复试一<i>复核 + 撰写</i></h3>
+        <p style="font-size:14.5px;margin-bottom:8px">adjustable crank slider 交底复核：找出<b>不清楚 / 不准确</b>之处并给落地方案，再写工作原理说明。</p>
+        <p style="font-size:13.5px;color:var(--ink-3);margin:0">交付：Word + 1 分钟录音 + AI 对话过程</p>
+      </div>
+      <div class="card tight">
+        <h3>复试二<i>对比 + 论证</i></h3>
+        <p style="font-size:14.5px;margin-bottom:8px">US 2025/0370311 A1：<b>耦合式单组</b> vs <b>脱钩式两组</b>叶片，列表对比 + 论证互改不是公知常识简单转换。</p>
+        <p style="font-size:13.5px;color:var(--ink-3);margin:0">交付：Word + 1 分钟录音 + AI 对话过程</p>
+      </div>
+    </div>
+
+    <div class="note">
+      <span class="ico">▍</span>
+      <p>三题其实考的是同一个人的三面：<b>能不能看懂图并把它画成装配关系</b>（初试）、<b>能不能发现交底里的坑并补上</b>（复试一）、<b>能不能说清「为什么不是显而易见」</b>（复试二）。面试官问细节，本质是在验证这三件事是不是你自己做的。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 二、初试 ===== -->
+<section id="t1">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>初试 · 转盘式收纳盒结构图</h2></div>
+    <p class="sec-desc">你交的是 4 个视图（源文件为 .3dm）。下面先把原题和原产品图摆出来，再逐图讲你画了什么。</p>
+
+    <div class="grid2">
+      <div>
+        <div class="card">
+          <h3>题目原文（要点）</h3>
+          <div class="quote">
+            该产品为一种<b>转盘式收纳盒</b>，包括<b>旋转盘（1）</b>和多个<b>收纳盒（6）</b>。多个收纳盒沿旋转盘的周向分布并安装于旋转盘上。
+            <p style="margin:10px 0 0">结构说明：收纳盒（6）底部设有<b>凸条（71）</b>；旋转盘（1）上设有与凸条（71）配合的结构；安装后，收纳盒能够<b>固定于旋转盘上</b>，并<b>可沿径向向外抽拉</b>。</p>
+          </div>
+          <ol class="num">
+            <li>用 CAD 或 SolidWorks 绘制以下<b>至少一幅</b>：① 单个收纳盒安装于旋转盘后的<b>局部结构图</b>；② 经过收纳盒中心的<b>径向剖面图</b>（按图中红框范围与方向）。</li>
+            <li>图中须表示出<b>凸条 71 与旋转盘的装配关系</b>，从而实现「安装后固定于旋转盘上、并可沿径向向外抽拉」。</li>
+            <li>无需纠结原产品实际情况与具体尺寸，只需给出<b>合理的结构</b>，正确表达各部件空间位置与装配关系。</li>
+          </ol>
+          <p style="font-size:13.5px;color:var(--ink-3);margin:0">最终导出 PDF / JPG。</p>
+        </div>
+      </div>
+      <div>
+        <figure class="shot">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PJB7bHRGYolRmex53pCcexIin3g" alt="原产品示意图：转盘式收纳盒">
+          <figcaption><span class="tag">原产品</span><b>题目给的产品示意图</b>：旋转盘 1、底环 2、顶盖 31/32、中心柱 55、周向分布的收纳盒 6、底部凸条 7/71、盒前的取物口 61。</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>你的四张图，各自在讲什么</h3>
+      <div class="figs">
+        <figure class="shot">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TPoxbbHvUoBoCcxIkGAcVTLgnsh" alt="整机俯视图">
+          <figcaption><span class="tag">图 1</span><b>整机俯视图</b>。—— 收纳盒 6 从盘心向盘缘径向布置，盒体呈梯形（内窄外宽，贴合周向排布），盘上同心圆表示顶盖 / 中心柱与盘的层次。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VNXLb89EIojGBRxPqBGcu0UJnvg" alt="径向剖面图">
+          <figcaption><span class="tag">图 2</span><b>径向剖面图（主图）</b>。—— 盒体 6 坐在旋转盘 1 上；<b>71 是盒底的凸条，已嵌入旋转盘 1 内的槽中</b>；红色点划线为中心线，右侧箭头表示<b>沿径向向外抽出</b>的方向。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KeDtbQBqUoC8YnxpKXacr34mnpd" alt="B-B 剖切俯视图">
+          <figcaption><span class="tag">图 3</span><b>带 B-B 剖切符号的俯视图</b>。—— 用剖切位置线 + 箭头交代「这条剖面是从哪儿剖的、往哪儿看」，让图 2 的剖面成立；盘内的槽用虚线表达为不可见轮廓。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GyiubctGnoOhIRx81zVcZoJhnNe" alt="局部剖面：凸条与收口槽的嵌合">
+          <figcaption><span class="tag">图 4</span><b>局部剖面（关键细节）</b>。—— 盘 1 上开<b>槽口收窄</b>的槽；凸条 71 端部<b>横截面加宽</b>成「凸」字形塞进槽内，宽部被槽口挡住上不去。这就是「固定 + 可抽拉」在几何上成立的依据。</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>把自己的答案讲成一句话<i>必背</i></h3>
+      <p style="margin-bottom:10px">这道题的核心不是画得漂亮，而是<b>用一个「移动副」同时满足互相矛盾的两条要求</b>：既固定、又能抽。</p>
+      <div class="note">
+        <span class="ico">▍</span>
+        <p><b>30 秒版本：</b>我把凸条 71 做成端部加宽的「凸」字形截面，旋转盘 1 上开沿径向延伸、<span class="key">槽口收窄的槽</span>。这相当于一个 T 型槽滑块副——槽口窄于凸条宽部，所以<b>竖直方向被槽口挡住、盒体抬不起来</b>；槽的两侧壁<b>限制横向晃动</b>；而槽沿径向是通的，<b>只保留沿径向这一个自由度</b>，盒就能沿径向抽出。于是「固定」和「抽拉」由同一对特征实现，不需要额外的螺丝或卡扣。</p>
+      </div>
+      <p style="font-size:14.5px;margin:0">三个自由度逐条对齐题目要求的表述，是这道题最容易被面试官认可的说法：<b>上下限位（固定）＋ 侧向限位（不晃）＋ 径向自由（可抽拉）</b>。</p>
+    </div>
+
+    <div class="card">
+      <h3>面试官大概率从这里问<i>追问准备</i></h3>
+
+      <details class="qa">
+        <summary><span class="qmark">Q1</span><span>为什么用「槽口收窄」的槽，而不是简单在盘上做个凹坑，把盒放进去？</span></summary>
+        <div class="qa-body">
+          <p class="lead">答题逻辑：先区分「靠形状」还是「靠摩擦/自重」。</p>
+          <ul>
+            <li>凹坑只约束<b>水平位置</b>，盒子一抬就出来了，且抽拉时会被坑壁卡住，不能连续滑动。</li>
+            <li>收口槽是<b>形封闭</b>（geometry closed）：靠槽口与凸条宽部的几何干涉实现上下限位，不依赖摩擦、不依赖自重，所以翻转产品也不会掉。</li>
+            <li>同时槽沿径向贯通 → 保留了唯一的移动自由度，正好对应题目要的「可沿径向向外抽拉」。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q2</span><span>T 型槽 / 燕尾槽 / 倒钩卡扣，你当时为什么这么选？</span></summary>
+        <div class="qa-body">
+          <p class="lead">三点比较，落在一个结论上：</p>
+          <ul>
+            <li><b>T 型槽</b>（你的方案）：槽口收窄、凸条端部加宽，用 T 型铣刀或注塑滑块一次成型；可拆装、可从盘缘推入、配合间隙可控。</li>
+            <li><b>燕尾槽</b>：斜面自锁、无间隙更紧，但需要斜面配合、拔模与加工更麻烦，且自锁会给抽拉增加阻力。</li>
+            <li><b>倒钩卡扣</b>：靠弹性变形卡入，装配方便但需要材料弹性，且反复拆装易疲劳；不允许连续滑动。</li>
+            <li>结论：本题允许「不纠结尺寸」，所以选<b>几何最简单、能一眼看出装配关系</b>的 T 型收口槽，既好画又能完整表达两个技术要求。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q3</span><span>盒子抽出来会不会掉出去、或者把盒子抽翻？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li><b>不脱出：</b>槽的径向外端做<b>封闭端 / 限位凸台</b>（或在凸条末端加挡块），行程到此为止。</li>
+            <li><b>不倾覆：</b>只要<b>抽出长度小于支撑长度</b>，盒与盘的重心仍落在支撑面上方；必要时把槽的支撑面做宽（图 4 的宽部本身就是加大支承面）。</li>
+            <li><b>不晃动：</b>凸条与槽两侧留小配合间隙；间隙大时可在槽侧加筋或做局部凸点，减小摆动。</li>
+          </ul>
+          <p style="margin:8px 0 0"><b>加分说法：</b>这是「结构设计的取舍」——限位越紧越稳但越难抽，间隙越大越顺但越晃，本题只需表达关系，实际产品按载荷定。</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q4</span><span>图 3 里的 B-B 剖切符号是干什么的？为什么剖面图要有中心线？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li><b>B-B：</b>剖切位置线 + 投射方向箭头，明确「从哪儿剖、往哪边看」，让图 2 的剖面有出处。没有它，剖面图就是悬空的。</li>
+            <li><b>中心线（点划线）：</b>过收纳盒中心，一是题目要求「经过收纳盒中心的径向剖面」，二是让读者一眼确认剖切平面正对盒的对称面。</li>
+            <li><b>剖面线：</b>被剖到的实体（盘 1、盒壁 6）画 45° 剖面线，未剖到但可见的槽用虚线，符合机械制图习惯。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q5</span><span class="risk">⚠ 风险题：题目写的是「CAD 或 SolidWorks」，你交的源文件是 .3dm（Rhino），怎么解释？</span></summary>
+        <div class="qa-body">
+          <p class="lead">不要辩解，讲清「工具差异不影响出图规范」这一层。</p>
+          <ul>
+            <li>如实说：二维线框是在 Rhino 里画的（我平时做工业设计建模用它更顺手），<b>但出图完全按二维工程图的规范做</b>：线型分层、剖面线、剖切符号、件号引线、中心线都按制图标准。</li>
+            <li>补一句能力证明：需要的话可以<b>导出 DXF/DWG 在 AutoCAD 里打开</b>，或者用 SolidWorks 重建成三维模型再出工程图——这只是工具切换，结构关系是一样的。</li>
+            <li>不要主动说「我不会 CAD/SolidWorks」，说「我用的工具是 Rhino，二维出图规范一致，需要时可以转到 AutoCAD/SolidWorks」。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q6</span><span>如果这个结构要写成权利要求，独立权利要求怎么写？</span></summary>
+        <div class="qa-body">
+          <p class="lead">专利视角的答法：把「固定 + 可抽拉」翻译成必要技术特征。</p>
+          <ul>
+            <li><b>主题：</b>一种转盘式收纳盒。</li>
+            <li><b>前序部分：</b>包括旋转盘和沿旋转盘周向分布的多个收纳盒。</li>
+            <li><b>特征部分：</b>收纳盒底部设有凸条；旋转盘上设有沿径向延伸、槽口宽度小于槽底宽度的滑槽；凸条端部设有宽度大于槽口的卡持部，卡持部可滑动地嵌设于滑槽内。</li>
+            <li><b>从权方向：</b>滑槽外端设限位部（防脱出）；凸条与滑槽之间设减摩结构；收纳盒为梯形截面、多个沿周向均布；滑槽数量与收纳盒数量对应。</li>
+            <li><b>要点：</b>「槽口宽度小于槽底宽度」+「卡持部嵌设」这两个特征，才真正实现了上下限位，是区别于「盘上开个凹槽」的区别技术特征，必须写进独权。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q7</span><span>这道题你觉得真正在考什么？自己哪里还能更好？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li><b>考什么：</b>读图 → 在脑子里补出三维装配关系 → 再用规范视图把它表达清楚。这正好是结构类专利代理人的日常：<b>看发明人的图，判断结构关系说不说得通，再画成附图</b>。</li>
+            <li><b>可以更好：</b>①可补一个<b>分解（爆炸）图</b>，装配顺序更直观；②图 4 可加<b>配合间隙与限位端</b>的标注；③若时间允许，补一句<b>结构效果的说明文字</b>（我交的是纯图）。</li>
+            <li>这样回答既诚实，又顺手展示了你知道「一份好的结构附图还差什么」。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 三、复试一 ===== -->
+<section id="t2">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>复试一 · adjustable crank slider 交底复核</h2></div>
+    <p class="sec-desc">这道题考的是「代理人第一次拿到交底稿」时的判断力：哪里说不通、怎么补、说明书怎么落笔。</p>
+
+    <div class="card">
+      <h3>题目原文（要点）</h3>
+      <div class="quote">
+        <p style="margin:0 0 8px">你作为专利代理人，收到发明人交底的一份 <b>adjustable crank slider</b> 原理图，请回答：</p>
+        <ol>
+          <li>结合对典型曲柄滑块工作原理的理解，判断这份交底中是否存在<b>不清楚或不准确</b>的地方？针对可能的问题，提供能帮助实现本案技术目的的<b>落地方案</b>。</li>
+          <li>撰写本发明<b>工作原理说明</b>：主要结构组成、各零部件连接关系与核心功能、<b>典型应用场景推荐</b>（即「adjustable」适用于什么场景）。</li>
+        </ol>
+        <p style="margin:8px 0 0"><b>要求：</b>可借助 AI；问题 1 要通俗易懂、不用专业术语但逻辑严密；问题 2 要严谨描述运动过程；另交 <b>1 分钟以内录音</b>与 <b>AI 对话过程</b>。限时 1 小时。</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>你的答案 · 问题 1：三处问题<i>按影响排序</i></h3>
+        <ol class="num">
+          <li><b>【核心】「可调」的调节与锁紧结构未公开</b>——图上只有「可调曲柄销」和 R1、R2 两个位置，<b>没说靠什么移动、靠什么锁紧</b>。这是本案发明点，缺了它，本领域技术人员做不出「可重复定位的可调行程」，直接关系到<b>方案能否实现</b>。</li>
+          <li><b>机构固定基准未标清</b>——没标曲柄绕哪个固定点回转，也没标滑块导轨与机架的关系，看不出<b>导轨轴线是否过回转中心</b>（对心 or 偏置）。</li>
+          <li><b>【补充性】动力输入未限定</b>——只标了 Input。这属于<b>公知常识</b>，说明书补一句「由动力装置驱动曲柄绕 O 回转」即可；<b>但不宜写进独立权利要求的必要技术特征</b>，否则白白限缩保护范围。</li>
+        </ol>
+        <p style="font-size:14.5px;margin:0"><b>落地方案（第 1 项）：</b>连续调节——曲柄盘上开径向滑槽，销钉装在槽内滑块上，丝杠带动，到位用锁紧螺母固定；有级调节——沿径向设多个定位销孔，销钉插入对应孔位锁定。<b>交底应明确其中一种并配局部结构图。</b></p>
+      </div>
+
+      <div class="card">
+        <h3>你的答案 · 问题 2：结构与运动</h3>
+        <ul class="dot">
+          <li><b>机架</b>：固定基准，提供回转中心 O 与滑块导轨。</li>
+          <li><b>曲柄（输入构件）</b>：本体几何尺寸固定，绕 O 回转。</li>
+          <li><b>可调曲柄销</b>：装在曲柄上，可沿<b>径向</b>调位并锁紧；销中心到 O 的距离称<b>偏心距 R</b>。</li>
+          <li><b>连杆（长度 L）</b>：一端与曲柄销铰接，一端与滑块铰接，传递运动与力。</li>
+          <li><b>滑块（输出构件）</b>：受导轨约束，仅作直线往复。</li>
+        </ul>
+        <p style="margin:0 0 10px"><b>运动链：</b>曲柄绕 O 回转 → 曲柄销作圆周运动 → 经连杆 → 滑块在导轨内直线往复（旋转运动转直线往复）。</p>
+        <p style="margin:0"><b>调节原理：</b>改 R。R1（近 O）→ 短行程 S1；R2（远 O）→ 长行程 S2。<b>对心布置 S ≈ 2R</b>；L 不改变行程大小，但影响位移规律、连杆摆幅与加速度。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>你在答案里「主动纠正 AI」的 7 条<i>最容易被追问，也是加分项</i></h3>
+      <p style="font-size:14.5px">原题明确要求写「AI 对话过程」，说明面试官会盯这一点：<b>你到底是抄了 AI，还是审过 AI</b>。这 7 条就是证据，要能一条条说出口。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>#</th><th>错误说法（AI 的）</th><th>你的修正</th><th>依据</th></tr></thead>
+          <tbody>
+            <tr><td class="dim">1</td><td><span>「曲柄半径固定」与「改变半径」并存</span></td><td><span>改为<b>曲柄本体尺寸不变，变化的是销到回转中心的偏心距 R</b></span></td><td><span>概念自相矛盾</span></td></tr>
+            <tr><td class="dim">2</td><td><span>「短行程频率高」</span></td><td><span>频率只由<b>输入转速</b>决定，与偏心距无关</span></td><td><span>一转一次往复</span></td></tr>
+            <tr><td class="dim">3</td><td><span>「长行程推力大」</span></td><td><span>推力取决于<b>曲柄转矩与力传递条件</b>，不由行程长短决定</span></td><td><span>能量/力传递关系</span></td></tr>
+            <tr><td class="dim">4</td><td><span>把「连杆摆角」当定值</span></td><td><span>摆角是随曲柄转角变化的瞬时量，改以<b>最大摆幅</b>表述，并补 L 的影响</span></td><td><span>运动学</span></td></tr>
+            <tr><td class="dim">5</td><td><span>写成既定的「连续可调」</span></td><td><span>连续或有级<b>取决于调节机构</b>，交底未限定，不能写死</span></td><td><span>不得超范围</span></td></tr>
+            <tr><td class="dim">6</td><td><span>把动力源当必要特征</span></td><td><span>动力输入属<b>公知常识</b>，写进说明书，不进独权</span></td><td><span>保护范围</span></td></tr>
+            <tr><td class="dim">7</td><td><span>自行补充尺寸 / 材料 / 参数</span></td><td><span>转向以附图箭头为准，<b>不编造交底未出现、也非公知的内容</b></span></td><td><span>不得凭空新增</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:14px;color:var(--ink-2);margin:12px 0 0">另外你还点出 <b>Piston / Slider 术语不一致</b>，并统一为「滑块」——这种「术语一致性」的敏感度，是代理人最值钱的习惯之一。</p>
+    </div>
+
+    <div class="card">
+      <h3>四个应用场景 ⇒ 一句话归纳<i>必背</i></h3>
+      <ul class="dot">
+        <li><b>多规格冲压 / 成型设备</b>：不同工件的工作行程与模具高度不同，改偏心距即可匹配（改变的是行程与动作空间，<b>不改变单位面积压制力</b>）。</li>
+        <li><b>自动装配、包装线的变距推送 / 移载</b>：工件尺寸变化时在线调行程，快速换产。</li>
+        <li><b>行程可调的往复流体输送（泵、计量、注浆）</b>：改行程改单次排量，实现变量输出。</li>
+        <li><b>教学演示 / 柔性制造实验平台</b>（可选）：直观演示 R、行程与摆幅的关系。</li>
+        <li><b>归纳句：</b>本机构的价值是<span class="key">同一台设备、不更换主运动构件，就能在一定范围内改变行程</span>；所以适用「产品规格多变、需要换产调行程」的场合。<b>工况固定、行程不需变时，普通曲柄滑块更简单经济</b>——这句主动说出「边界」，很加分。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>面试官大概率从这里问<i>追问准备</i></h3>
+
+      <details class="qa">
+        <summary><span class="qmark">Q1</span><span>「调节和锁紧结构没公开」这个问题，严重到什么程度？专利上叫什么？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>叫<b>公开不充分</b>（专利法 26 条 3 款）：说明书没把技术方案写清楚到本领域技术人员能实现。对本案来说，发明点就是「行程可调」，而实现可调的手段缺失 → 很可能被认为<b>无法实现</b>。</li>
+            <li>顺带区分一下：<b>26.3 是「写不清、做不出」；26.4 是「权利要求得不到说明书支持」</b>。这里是 26.3 为主。</li>
+            <li>代理人的动作：不是自己编，而是<b>发补充交底清单给发明人</b>——调节方式（连续/有级）、锁紧方式、行程范围、重复定位精度、是否要局部结构图。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q2</span><span>S ≈ 2R 是怎么来的？为什么说「≈」？</span></summary>
+        <div class="qa-body">
+          <p class="lead">能写式子最好，写不出就讲清两个端点。</p>
+          <p>对心曲柄滑块，滑块位置（以 O 为原点）：</p>
+          <p style="font-family:'Noto Serif SC',serif;font-size:16px;color:var(--blue);margin:6px 0 10px">x = R·cosθ + √(L² − R²sin²θ)</p>
+          <ul>
+            <li>θ = 0（外止点）：x = R + L；θ = 180°（内止点）：x = −R + L。</li>
+            <li>所以行程 <b>S = 2R</b>，对心时是<b>精确值</b>。</li>
+            <li>写成「≈」是因为实际机构存在<b>偏置、间隙、连杆比</b>等因素，工程上按近似处理；<b>偏置</b>时内外止点不再对称，S 与 2R 有偏差。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q3</span><span>连杆长度 L 到底影响什么？为什么它不改行程却很重要？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>行程只由 R 决定；但 L 影响<b>位移曲线形状、速度与加速度</b>。</li>
+            <li>最大摆幅 <b>ψ<sub>max</sub> = arcsin(R/L)</b>：L 越短摆幅越大，侧向力越大、导轨磨损越严重。</li>
+            <li>加速度 ≈ Rω²(cosθ + (R/L)·cos2θ)：<b>R/L 越大，二阶惯性力越明显</b>，高速时冲击和噪声上升。</li>
+            <li>还有一个专利上的意义：如果你只写「改变 R」，而没写 L 的约束，<b>可能被规避</b>——别人用「改 L + 改曲柄」实现调行程就绕开了。所以从权里可以补 L 的范围或 L/R 比值。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q4</span><span>急回特性为什么不写进本案？什么情况下才有？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li><b>急回只在偏置曲柄滑块</b>（导轨轴线不过 O 点，有偏距 e）中存在：工作行程与回程的曲柄转角不等，形成极位夹角 θ。</li>
+            <li>行程速比系数 <b>K = (180° + θ)/(180° − θ)</b>，K &gt; 1 才有急回。</li>
+            <li>本案交底没标导轨与 O 的关系，<b>不能确定对心还是偏置</b>，所以我在答案里写的是「需在明确布置形式后确定」——不硬下结论。</li>
+            <li>这也是个可以主动展示的点：<b>「我不写没依据的效果」</b>，正是专利撰写的基本纪律。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q5</span><span>为什么动力输入不能写进独立权利要求？那独权怎么定？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>独权写的是<b>必要技术特征</b>——缺了就不成立的特征。动力源（电机、减速机、联轴器）是任何曲柄滑块都有的公知常识，写进去只会<b>限缩保护范围</b>，别人换个驱动方式就规避了。</li>
+            <li><b>建议独权：</b>一种行程可调的曲柄滑块机构，包括机架、绕机架上的回转中心 O 转动的曲柄、连杆、受导轨约束的滑块；其特征在于：曲柄上设有可沿其径向调节位置并可锁紧的曲柄销，连杆一端与曲柄销铰接、另一端与滑块铰接。</li>
+            <li><b>从权：</b>调节机构具体化（径向滑槽+丝杠+锁紧螺母 / 多个定位销孔）；锁紧件形式；导轨轴线过 O（对心）或设偏距 e（偏置）；动力装置与曲柄的连接方式。</li>
+            <li>一句话原则：<b>特征上独权要宽，实施例里要全。</b></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q6</span><span>如果审查员说「径向调位 + 锁紧」是常规手段，你怎么答创造性？</span></summary>
+        <div class="qa-body">
+          <p class="lead">按三步法讲，别只说「很新颖」。</p>
+          <ul>
+            <li><b>确定最接近现有技术</b>：普通（定行程）曲柄滑块机构。</li>
+            <li><b>确定区别特征与实际解决的技术问题</b>：区别是「曲柄销径向可调且可锁紧」；问题是「同一台设备在不更换主运动构件的前提下改变滑块行程」。</li>
+            <li><b>是否显而易见</b>：现有技术的调节思路多在<b>更换曲柄 / 改变连杆 / 加偏心套</b>上，而且改行程往往牺牲定位精度与刚性；本案把「调节」放在<b>销-曲柄</b>这一最靠近运动源、受力最小的界面，并用锁紧件保持定位 → 不是简单的「把销做松一点」。</li>
+            <li><b>技术效果</b>：不拆机、不换件即可换行程，且换产时间、备件种类下降。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q7</span><span>你的 1 分钟录音说了什么？如果现在让你重录呢？</span></summary>
+        <div class="qa-body">
+          <p class="lead">录音 = 文档的 30–60 秒摘要，结构固定三段：</p>
+          <ul>
+            <li><b>0–15 秒 · 是什么：</b>一份行程可调的曲柄滑块交底，核心是曲柄销可沿径向调位并锁紧，从而改变偏心距 R、改变滑块行程 S≈2R。</li>
+            <li><b>15–35 秒 · 缺什么：</b>交底只给了 R1/R2 两个位置，缺调节与锁紧结构、缺固定基准，属于公开不充分风险；建议补充径向滑槽+丝杠+锁紧螺母，或多孔位有级调节。</li>
+            <li><b>35–60 秒 · 用在哪：</b>适合多规格冲压、包装线变距推送、变量泵等「不换件、换行程」的场合。</li>
+            <li>要背下来的其实是这句：<b>「本案的价值不是行程能变，而是不换件就能变。」</b></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 四、复试二 ===== -->
+<section id="t3">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>复试二 · 摄像头可变光圈 / 快门模组</h2></div>
+    <p class="sec-desc">US 2025/0370311 A1（Apple，公开日 2025-12-04）。这道题考的是「结构对比 + 创造性论证」两件事，落点在第二问的「为什么不是简单转换」。</p>
+
+    <div class="card">
+      <h3>题目原文（要点）</h3>
+      <div class="quote">
+        <p style="margin:0 0 8px">该申请通过不同实施例披露了两套手机摄像头光圈组件方案：<b>方案一</b> 耦合式单组叶片结构；<b>方案二</b> 脱钩式两组叶片结构。</p>
+        <ol>
+          <li>请<b>列表对比</b>这两套技术方案在结构上的异同。</li>
+          <li>结合两套方案的<b>核心差异点</b>，分别论证为什么将方案一 / 二改进为方案二 / 一<b>并非基于公知常识的简单转换</b>，而是具有<b>预料不到的技术效果</b>。</li>
+        </ol>
+        <p style="margin:8px 0 0"><b>要求：</b>可借助 AI；说清技术方案的基本逻辑；若借助 AI，须注明<b>如何验证 AI 答案的准确性或修正其偏差</b>；另交 1 分钟录音。限时 1 小时。</p>
+      </div>
+      <p style="font-size:14px;color:var(--ink-2);margin:0"><b>你在答案开头主动限定的一句话很关键：</b>素材为说明书 [0001]–[0071] 与 FIG.1A–FIG.9，<b>不含权利要求书，故只论结构，不涉保护范围</b>。——这句话本身就是代理人的专业直觉，面试时一定要主动说出来。</p>
+    </div>
+
+    <div class="card">
+      <h3>先记牢：两套方案在解决同一个矛盾</h3>
+      <div class="note">
+        <span class="ico">▍</span>
+        <p><b>[0023] 是本题的题眼：</b>两层三加三布局（每层三片）收拢时<b>同层叶片互撞、关不严</b>，只能调光圈；六层布局<b>能关严，但堆叠太高装不进手机</b>。本申请用<b>三层以内</b>的重叠，兼得「调光圈」与「完全关闭」两个功能，给出两条路径——方案一和方案二。</p>
+      </div>
+      <p style="font-size:14.5px;margin:0">所以：<b>相同点</b>是都贴近第一镜片、都由定子（壳体）+ 叶片 + 执行器构成、都以 VCM 为动力、都靠转子转动与销槽约束驱动叶片、都以最少层数兼得两功能 → <b>共享同一发明构思</b>。<b>真正的差异不在零件数量，而在机构类型</b>：一个是<b>双约束共轭</b>，一个是<b>单铰链独立</b>。</p>
+    </div>
+
+    <div class="card">
+      <h3>你的对比表<i>面试可能让你脱稿复述 3 行</i></h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th>比较维度</th><th>方案一：耦合式（单组）</th><th>方案二：脱钩式（两组）</th><th>依据</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="dim">主要构件</td><td><span>定子 130、转子 120、叶片 110A/110B、法兰 114（孔径 108）、VCM、柔性板 120</span></td><td><span>光圈组 310A/310B、快门组 320A/320B、连接销 312/322、壳体 103、执行器</span></td><td><span>FIG.1A；3A</span></td></tr>
+            <tr><td class="dim">功能分配</td><td><span>一组叶片<b>兼做</b>光圈与快门</span></td><td><span>光圈组调孔径，快门组<b>专职</b>全闭</span></td><td><span>[0025]</span></td></tr>
+            <tr><td class="dim">每片约束</td><td><span><b>两个</b>：槽 212 配转子销 ＋ 圆孔配定子销</span></td><td><span><b>一个</b>：单销铰接壳体，绕销摆动</span></td><td><span>[0044]；[0062]</span></td></tr>
+            <tr><td class="dim">机构类型</td><td><span><b>双约束共轭</b>，两片互为镜像、缺一不可</span></td><td><span><b>单铰链独立</b>，两组互不牵连</span></td><td><span>[0048]；[0057]；[0061]</span></td></tr>
+            <tr><td class="dim">三态成形</td><td><span>开 → 中（112A＋112B 拼合）→ 关（两片重叠盖住 106）</span></td><td><span>光圈组摆出孔径、快门组对合全遮，可<b>先后或同时</b></span></td><td><span>[0055]；[0057]；[0063]–[0064]</span></td></tr>
+            <tr><td class="dim">驱动</td><td><span>VCM 驱动转子相对定子转，经销槽带动叶片</span></td><td><span>执行器直驱；可各配一个、共用一个或每片独立</span></td><td><span>[0028]；[0062]</span></td></tr>
+            <tr><td class="dim">层数</td><td><span>两层（STACK 剖面）</span></td><td><span>基础型两层；六片变体三层（Height 650）</span></td><td><span>FIG.2A；[0060]；[0067]</span></td></tr>
+            <tr><td class="dim">型线与光学</td><td><span>型线须兼顾成孔与全闭，约束集中</span></td><td><span>光圈组可做圆孔，减少杂散光、像差、衍射，<b>无限档调节</b></span></td><td><span>[0032]–[0035]；[0070]</span></td></tr>
+            <tr><td class="dim">防漏光／防干涉</td><td><span>边缘倒角成微重叠；外缘修边夹角 &gt; 90°；<b>销距 422 &lt; 424</b></span></td><td><span>对合处以图案形状 506／界面 530 控接缝</span></td><td><span>[0056]–[0069]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>第二问：两方向为什么都不是「简单转换」</h3>
+      <p style="font-size:14.5px">你的答法很稳：先立一个判断标准，再分别拆解，最后给反向教导。面试时照这个骨架讲就不会散。</p>
+
+      <div class="grid2">
+        <div class="card tight" style="margin:0">
+          <h3 style="font-size:16px">一 → 二：要动四件事</h3>
+          <ol class="num" style="margin-bottom:0">
+            <li><b>型线重画</b>：方案一两片是<b>互补的配对型线</b>，单片遮不全；拆开后各自都要能独立成孔或独立全遮。</li>
+            <li><b>机构换型</b>：双约束共轭 → 单铰链摆动，销位、摆动包络、层间让位全部要重算。</li>
+            <li><b>层数更紧</b>：仍要压在两至三层，换成六片光圈组就顶到三层（[0067]）。</li>
+            <li><b>防干涉对象变化</b>：由「同组自撞、外缘越界」变为「两组之间的层间干涉」与「快门组对合」。</li>
+          </ol>
+          <p style="font-size:14px;margin:12px 0 0"><b>关键澄清：</b>[0062] 两组<b>可共用一个执行器</b>，所以改造不是靠增加驱动件，而是靠<b>功能与构型分立</b>。若只是「加一组叶片加一个马达」，那才是简单替换。</p>
+        </div>
+        <div class="card tight" style="margin:0">
+          <h3 style="font-size:16px">二 → 一：合并更难</h3>
+          <ol class="num" style="margin-bottom:0">
+            <li>合并会<b>撞回 [0023] 的死结</b>——同层叶片在闭合前互撞，正是现有技术的缺陷。</li>
+            <li>一片兼两用必须靠<b>转子销 + 定子销的双约束</b>形成共轭轨迹，并配合<b>销距 422 &lt; 424</b> 与外缘修边才不越界（[0067][0068]）。</li>
+            <li><b>全闭段与成孔段共用一条外轮廓</b>，中态靠 112A＋112B 拼合让出指定孔径（[0055][0057]），是轮廓层面的取舍。</li>
+            <li>层数减到两层是<b>以设计难度换来的</b>；行业常规是「加层加件」，减层才是非常规选择。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="note warn" style="margin-top:16px">
+        <span class="ico">▍</span>
+        <p><b>最硬的一条是反向教导（[0056]）：</b>合并后叶片<b>转动半径变大、外缘越出转子外周</b>，必须专门修边并调整销距才能化解。也就是说，现有技术对「合并」给出的信号是<b>负面的</b>——本领域技术人员<b>没有动机</b>主动去做。这一句比任何「效果更好」都有说服力。</p>
+      </div>
+
+      <h3 style="margin-top:20px">预料不到的效果：有原文基准可依</h3>
+      <ul class="dot">
+        <li><b>[0023] 自带对照</b>：两层关不严、六层才关得严。</li>
+        <li>本申请在<b>两层（[0060]）至三层（[0067]）</b>内兼得两种功能：方案二还多出<b>独立的快门动作链与圆形小光圈</b>（[0032]–[0035][0070]）；方案一则把<b>「层数—全闭」的绑定直接打破</b>。两者都是<b>质变，不是省一层</b>。</li>
+        <li><b>边界必须注明（你写了，很专业）：</b>说明书无「预料不到」字样，也无同高度对比数据，故本文只论证「可成立的质变」；若进入专利程序主张，宜补<b>全闭成功率、档位精度、失效概率、装配良率</b>等数据。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>你在答案里纠正 AI 的 7 条<i>和核对口径</i></h3>
+      <p style="font-size:14.5px">这一题被问「你用了 AI 吧」的概率接近 100%。你的答案里已经写好了答案：<b>我是拿原文校 AI 的</b>。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>#</th><th>AI 的说法</th><th>你的修正</th></tr></thead>
+          <tbody>
+            <tr><td class="dim">1</td><td><span>称「仅可读至 [0029]」，却已引用 [0068]</span></td><td><span>前后矛盾；核实附件第 11–16 页含 [0022]–[0071] 后<b>按其重写</b></span></td></tr>
+            <tr><td class="dim">2</td><td><span>把<b>连接销当驱动件</b></span></td><td><span>依 [0062] 改为「<b>执行器驱动、销仅约束</b>」</span></td></tr>
+            <tr><td class="dim">3</td><td><span>称修边用于「避免同层叶片相撞」</span></td><td><span>依 [0056]–[0068] 更正为<b>防止外缘越出转子外周</b>，并补入 422＜424</span></td></tr>
+            <tr><td class="dim">4</td><td><span>称快门组「可快速闭合控制曝光时间」</span></td><td><span>全文无记载，<b>删除</b>；未记载的效果不得作为意外效果主张</span></td></tr>
+            <tr><td class="dim">5</td><td><span>称方案二层数「未明确」</span></td><td><span>[0060] 两层、[0067] 三层，按<b>基础型与六片变体</b>分述</span></td></tr>
+            <tr><td class="dim">6</td><td><span>称「无对比数据不能主张预料不到」</span></td><td><span>[0023] 自带对照基准，改以「<b>打破层数—全闭绑定</b>」论证并注明数据边界</span></td></tr>
+            <tr><td class="dim">7</td><td><span>把两方案笼统写作「与销／槽耦合」</span></td><td><span>依 [0044][0062] 补入<b>双约束 vs 单铰链</b>之别，作为核心论点</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:14.5px;margin:14px 0 6px"><b>你那三条核对口径，建议原话背下来：</b></p>
+      <ul class="dot">
+        <li>段落号<b>回原文</b>，指不到的结论不写；</li>
+        <li>层数、销数、片数<b>回 FIG.2A 与 FIG.6D 剖面逐个清点</b>；</li>
+        <li>同一问题先让 AI <b>扮审查员反驳</b>、再给申请人答复，<b>两次一致处才采用</b>。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>面试官大概率从这里问<i>追问准备</i></h3>
+
+      <details class="qa">
+        <summary><span class="qmark">Q1</span><span>「预料不到的技术效果」在审查上怎么用？跟「效果更好」有什么不同？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>它是<b>创造性三步法第三步</b>的判断依据：区别特征是否带来<b>本领域技术人员无法预期</b>的效果。若只是「更好一点」——比如效率小幅提高、成本略降——通常算<b>可预期的优化</b>，不足以支撑创造性。</li>
+            <li>「预料不到」要落在<b>质变 / 打破既有规律</b>上：本案就是把「层数—能否全闭」这个行业里被认为绑定的关系<b>解开了</b>（两层也关得严）。</li>
+            <li>而且它必须有<b>依据</b>：说明书里能指到的对照（[0023]），或者补交的对比数据。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q2</span><span>为什么「加一组叶片加一个马达」就是简单替换，而本案的改造不是？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>简单替换的标志：<b>只增加/替换零件，原有的结构与功能关系不变</b>，效果可预期（多一组就多一个功能）。</li>
+            <li>本案的改造动了三处<b>互相咬合</b>的东西：<b>功能分配</b>（兼用 → 分立）、<b>约束方式</b>（双约束共轭 → 单铰链）、<b>机构类型</b>（成对镜像 → 独立摆动）。任何一处单独改都不成立——比如只拆一组叶片，型线就不配对；只换铰链，全闭段就盖不住。</li>
+            <li>再加上 [0062] 明确两组<b>可共用一个执行器</b>，说明它不是靠堆驱动件，而是靠<b>构型重新分工</b>。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q3</span><span>422 与 424、112A/112B、506/530 分别是什么？能说清吗？</span></summary>
+        <div class="qa-body">
+          <p class="lead">件号要能对上「它约束了什么」，而不是只报数字。</p>
+          <ul>
+            <li><b>422 / 424（[0067][0068]）：</b>与销位、外缘相关的尺寸关系，条件 <b>422 &lt; 424</b> 是保证叶片转动时<b>外缘不越出转子外周</b>的几何前提；合并方案必须靠它才成立。</li>
+            <li><b>112A / 112B（[0055][0057]）：</b>方案一的两片叶片，中态时<b>拼合让出指定孔径</b>，全闭时两片重叠盖住开口 106。</li>
+            <li><b>506 / 530（[0063] 一带）：</b>方案二两组对合处的<b>图案形状与界面</b>，用来控制接缝、防漏光。</li>
+            <li>现场答不上具体数值也别慌：说清「它是防止外缘越界的几何条件」比背数字重要。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q4</span><span>这两套方案能放进同一件申请吗？单一性怎么说？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>可以主张：两方案<b>共享同一发明构思</b>——「以三层以内的重叠兼得调光圈与全闭」，且解决同一技术问题、产生相同技术效果，具备<b>单一性</b>，可作为一件申请的两个实施例（原申请本身就是这么做的）。</li>
+            <li>稳妥做法：独权用<b>功能性 / 上位</b>表述（层数 ≤ 3 且同时具备光圈与快门功能），从权分别限定「耦合式单组」与「脱钩式两组」。</li>
+            <li>如果审查员发单一性异议，或考虑保护强度，可<b>分案</b>——把两套机构各自写成独立权利要求，避免一个方案被另一个拖累。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q5</span><span>如果审查员说「对比文件 1 + 公知常识」显而易见，你怎么答复？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li><b>先否动机：</b>[0056] 是<b>反向教导</b>——合并会让叶片外缘越出转子外周，现有技术明确提示不要合并，本领域技术人员缺乏改进动机。</li>
+            <li><b>再否能力：</b>改造需同步重画配对型线、重构约束、重算层间让位，属<b>系统性重构</b>，超出「常规设计能力」的范畴。</li>
+            <li><b>最后给效果：</b>打破「层数—全闭」绑定，两层即可兼得两功能，并附对比数据（闭成功率、档位精度等）。</li>
+            <li>顺序很重要：<b>没动机 → 没能力 → 有效果</b>，三层都说完才算完整答复。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary><span class="qmark">Q6</span><span>你为什么只论结构、不谈权利要求？</span></summary>
+        <div class="qa-body">
+          <ul>
+            <li>因为附件给的是说明书 [0001]–[0071] 与附图，<b>不含权利要求书</b>。没有权利要求，就无法确定保护范围，也就无法做侵权比对或范围评价。</li>
+            <li>这句话的价值在于：<b>知道自己手上有什么材料、能得出什么结论、不能得出什么结论</b>——这正是代理人最基本的自律，也是你这道题最该被看见的地方。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 五、追问演练 ===== -->
+<section id="ask">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>追问演练 · 面试官一定会绕回来的 5 个方向</h2></div>
+    <p class="sec-desc">题目细节问完之后，通常会落到这几类「元问题」上。每题都给了可以直接说出口的答法。</p>
+
+    <details class="qa">
+      <summary><span class="qmark">Q1</span><span>「这三道题，你觉得各自在考什么？」</span></summary>
+      <div class="qa-body">
+        <ul>
+          <li><b>初试</b>：读图 + 结构想象 + 装配关系表达。考的是能不能把「文字描述的结构关系」变成「看得懂的附图」——这是结构类专利代理人的日常动作。</li>
+          <li><b>复试一</b>：拿到交底稿的<b>判断力</b>。考的是能不能发现「发明点所在的地方恰好没写」这种致命缺陷，并给出可落地的补齐方案；再考能不能把运动过程写得严谨、不越界。</li>
+          <li><b>复试二</b>：<b>结构对比 + 创造性论证</b>。考的是能不能从两份方案里抽出「机构类型」这种本质差异，并用反向教导和对照基准论证「不是显而易见」。</li>
+          <li><b>收口一句：</b>三道题其实是同一条链——<b>看懂结构 → 补全结构 → 论证结构</b>。</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="qa">
+      <summary><span class="qmark">Q2</span><span>「AI 用了多少？哪些是你自己做的？」</span></summary>
+      <div class="qa-body">
+        <p class="lead">不否认用 AI（题目本来就允许），重点讲<b>分工与验证</b>。</p>
+        <ul>
+          <li>分工：AI 负责<b>初稿与压缩</b>（把长材料变短、把结构关系列成条目）；我负责<b>定框架、核事实、改结论</b>。</li>
+          <li>验证：段落号回原文、件号回附图清点、物理量做量纲与运动学校核、让 AI 扮审查员反驳再看答复是否站得住。</li>
+          <li>成果：两题加起来<b>纠正了 14 处偏差</b>，其中「把连接销当驱动件」「删掉无记载的快门速度效果」这两处，如果不改，会直接导致结论错误。</li>
+          <li>态度句：<b>「AI 能帮我把材料嚼碎，但嚼完咽不咽得下、有没有毒，得我自己判断。」</b></li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="qa">
+      <summary><span class="qmark">Q3</span><span>「你自己觉得哪一处答得最不放心？」</span></summary>
+      <div class="qa-body">
+        <p class="lead">准备一个真实的、但不致命的短板，并接上改进方案。</p>
+        <ul>
+          <li><b>可选短板 A（初试）：</b>只交了二维视图，没做爆炸图，装配顺序不够直观；另外题目写 CAD/SolidWorks，我用的是 Rhino 出图。</li>
+          <li><b>可选短板 B（复试二）：</b>「预料不到」只能论证到「质变可成立」，缺同高度对比数据；如果真进申请程序，需要补闭成功率、档位精度等实验数据。</li>
+          <li><b>接法：</b>说完短板立刻给方案（补爆炸图 / 补数据清单 / 转 DXF 交 AutoCAD），<b>不要只认错不收尾</b>。</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="qa">
+      <summary><span class="qmark">Q4</span><span>「如果给你更多时间，你会补什么？」</span></summary>
+      <div class="qa-body">
+        <ul>
+          <li><b>初试：</b>加爆炸图与配合间隙标注；补一段结构效果说明；导出 DWG 供审阅。</li>
+          <li><b>复试一：</b>补一张「调节机构」的示意附图（滑槽+丝杠+锁紧螺母），并画出行程—偏心距关系；把独权与从权各写一版做对比。</li>
+          <li><b>复试二：</b>把两套方案画成机构简图（约束点、自由度），一页说清「双约束共轭 vs 单铰链」；补一张层数—功能对照矩阵。</li>
+          <li>这道题其实在看你<b>有没有质量意识</b>，而不是看你交了多少东西。</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="qa">
+      <summary><span class="qmark">Q5</span><span>「你没有专利代理师资格、也不是机械专业，凭什么做结构类专利？」</span></summary>
+      <div class="qa-body">
+        <ul>
+          <li>专业：工业设计，但课程与项目都落在<b>机械结构</b>上——机械工程实验室核心研发成员，用 3D 打印 / CNC 做结构件加工与装配测试，主导过《净叶先锋》《睿析胸腔》的结构建模与样机搭建调试，解决过装配干涉。<b>能判断结构「做不做得出来」</b>，这是写结构类专利的底子。</li>
+          <li>技能：三维建模与产品级渲染 → 读图、建模、出工程图这条链是通的；这正是初试那张图在做的事。</li>
+          <li>态度：这次三道题里我做的事——找缺陷、核原文、控边界、辨术语——就是代理人的日常工作方式；资格证可以考，习惯和方法得先有。</li>
+          <li>收口：<b>「我不是从法条进这个行业，是从结构进这个行业，然后补法条。」</b></li>
+        </ul>
+      </div>
+    </details>
+
+    <div class="card">
+      <h3>面试前 10 分钟的最后检查</h3>
+      <ul class="dot">
+        <li><b>初试</b>：能在 30 秒内说清「收口槽 + 加宽凸条 = 上下限位 + 径向自由」。</li>
+        <li><b>复试一</b>：能说出「核心问题是调节与锁紧结构未公开，属公开不充分（26.3）」。</li>
+        <li><b>复试一</b>：能被追问 S≈2R、L 的作用、为什么急回不写。</li>
+        <li><b>复试二</b>：能一口气说出「双约束共轭 vs 单铰链独立」＋「[0023] 两层关不严、六层太高」＋「[0056] 反向教导」。</li>
+        <li><b>复试二</b>：能说出 422＜424 是防止外缘越出转子外周。</li>
+        <li><b>通用</b>：AI 是怎么被验证的，能举两个具体例子。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 六、速记 ===== -->
+<section id="memo">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">06</span><h2>30 秒速记</h2></div>
+    <p class="sec-desc">进门前扫一眼：件号、公式、段落号。</p>
+
+    <div class="grid3" style="margin-bottom:16px">
+      <div class="memo">
+        <div class="lbl">初试 · 件号</div>
+        <div class="val">1 · 6 · 71
+          <small>1 旋转盘 ／ 6 收纳盒 ／ 71 底部凸条。核心关系：收口槽 + 加宽凸条 = 上下限位（固定）+ 径向自由（可抽拉）。</small>
+        </div>
+      </div>
+      <div class="memo">
+        <div class="lbl">复试一 · 公式</div>
+        <div class="val">S = 2R
+          <small>对心精确成立；ψ<sub>max</sub> = arcsin(R/L)；频率只由转速定；急回需偏置，K=(180°+θ)/(180°−θ)。</small>
+        </div>
+      </div>
+      <div class="memo">
+        <div class="lbl">复试二 · 关键段号</div>
+        <div class="val">[0023] · [0056]
+          <small>[0023] 两层关不严 / 六层太高（自带对照）；[0056] 合并后外缘越界（反向教导）；[0060] 两层、[0067] 三层、[0062] 共用执行器。</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid3">
+      <div class="memo">
+        <div class="lbl">复试一 · 三处问题</div>
+        <div class="val" style="font-size:16px">①调节锁紧未公开<br>②基准未标清<br>③动力未限定
+          <small>①核心（26.3 公开不充分）／②次要／③公知常识，不写进独权。</small>
+        </div>
+      </div>
+      <div class="memo">
+        <div class="lbl">复试二 · 三个差异</div>
+        <div class="val" style="font-size:16px">功能分配<br>约束方式<br>机构类型
+          <small>双约束共轭（两销、成对镜像、缺一不可）vs 单铰链独立（单销、两组互不牵连）。</small>
+        </div>
+      </div>
+      <div class="memo">
+        <div class="lbl">复试二 · 三个数字</div>
+        <div class="val" style="font-size:16px">2 层 / 3 层 / 6 层<br>422 &lt; 424
+          <small>六层能关严但装不进手机；本申请压到 2–3 层；422＜424 防外缘越出转子外周。</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 七、自测 ===== -->
+<section id="selfcheck">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">07</span><h2>自测清单</h2></div>
+    <p class="sec-desc">每条都要能<b>不看稿说 20 秒</b>。勾选状态会记在这台电脑上，刷新不丢。</p>
+
+    <div class="progress-line">
+      <span>已掌握</span>
+      <span class="bar"><i id="barFill"></i></span>
+      <b><span id="doneCount">0</span> / <span id="totalCount">0</span></b>
+    </div>
+
+    <div class="check" id="checkList"></div>
+
+    <div class="note">
+      <span class="ico">▍</span>
+      <p>没勾满不要紧——<b>把没勾的那几条挑出来，对着「追问准备」里的折叠答案念两遍</b>，比从头再读一遍整套题有效得多。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    复习材料整理自你的三份提交：初试答卷（4 视图 PDF）、复试一《可调曲柄滑块机构交底复核与工作原理说明》、复试二《摄像头可变光圈—快门一体模组的两套方案结构对比与创造性论证》。<br>
+    追问区标注的答法为备考提纲，用于组织语言，不代表你当时的原始表述。
+  </div>
+</footer>
+
+<script>
+/* ===== 自测清单 ===== */
+var ITEMS = [
+  ["初试：用一句话说清「收口槽 + 加宽凸条」为什么能同时固定又可抽出（上下限位 + 侧向限位 + 径向自由）", "初试"],
+  ["初试：T 型槽 / 燕尾槽 / 倒钩卡扣 三者怎么选，我为什么选收口槽", "初试"],
+  ["初试：B-B 剖切符号与中心线各自解决什么问题", "初试"],
+  ["初试：被问「题目写 CAD/SolidWorks，你为什么用 Rhino」时的口径", "初试"],
+  ["初试：若写成权利要求，独权怎么写（槽口宽度小于槽底宽度 + 卡持部嵌设）", "初试"],
+  ["复试一：三处问题按影响排序，并能说出「调节与锁紧结构未公开」属公开不充分（26.3）", "复试一"],
+  ["复试一：两种落地方案——径向滑槽+丝杠+锁紧螺母（连续）／多定位销孔（有级）", "复试一"],
+  ["复试一：S = 2R 怎么来的，为什么对心时是精确值", "复试一"],
+  ["复试一：连杆长度 L 影响什么（摆幅 arcsin(R/L)、加速度、规避风险）", "复试一"],
+  ["复试一：为什么频率与偏心距无关、推力不由行程决定、急回只在偏置时存在", "复试一"],
+  ["复试一：为什么动力输入不能进独权，独权应该写哪几个特征", "复试一"],
+  ["复试一：四个应用场景 + 一句「不换件就能变行程」的归纳", "复试一"],
+  ["复试二：两套方案的三个本质差异（功能分配／约束方式／机构类型）", "复试二"],
+  ["复试二：[0023] 讲的是什么，为什么它是本题的题眼", "复试二"],
+  ["复试二：一→二要动的四件事，以及「加一组叶片加一个马达」为什么才是简单替换", "复试二"],
+  ["复试二：二→一 为什么更难（撞回 [0023] + 双约束 + 共用外轮廓）", "复试二"],
+  ["复试二：[0056] 反向教导怎么用来否掉「有改进动机」", "复试二"],
+  ["复试二：预料不到的效果凭什么成立，边界（缺同高度对比数据）怎么说", "复试二"],
+  ["复试二：422＜424 是什么，防止什么", "复试二"],
+  ["复试二：两方案单一性怎么答、要不要分案", "复试二"],
+  ["通用：AI 是怎么被验证的，能举两个具体的纠错例子", "通用"],
+  ["通用：三个「元问题」——考什么／哪处最不放心／多给时间补什么", "通用"],
+  ["通用：非机械专业、无代理师资格，凭什么做结构类专利", "通用"]
+];
+
+(function(){
+  var box = document.getElementById('checkList');
+  var KEY = 'interview_review_checks_v1';
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) { saved = {}; }
+
+  var html = '';
+  for (var i = 0; i < ITEMS.length; i++) {
+    var t = ITEMS[i][0], g = ITEMS[i][1];
+    html += '<label class="check-row' + (saved[i] ? ' done' : '') + '" data-i="' + i + '">'
+         +  '<input type="checkbox" ' + (saved[i] ? 'checked' : '') + '>'
+         +  '<span class="txt"><b style="color:#7d8895;font-weight:500;font-size:12.5px;margin-right:8px">' + g + '</b>' + t + '</span>'
+         +  '</label>';
+  }
+  box.innerHTML = html;
+
+  var total = ITEMS.length;
+  document.getElementById('totalCount').textContent = total;
+
+  function refresh(){
+    var n = 0;
+    var rows = box.querySelectorAll('.check-row');
+    for (var j = 0; j < rows.length; j++) {
+      if (rows[j].querySelector('input').checked) n++;
+    }
+    document.getElementById('doneCount').textContent = n;
+    document.getElementById('barFill').style.width = (n / total * 100) + '%';
+  }
+
+  box.addEventListener('change', function(e){
+    if (e.target.tagName !== 'INPUT') return;
+    var row = e.target.closest('.check-row');
+    var idx = row.getAttribute('data-i');
+    saved[idx] = e.target.checked;
+    if (e.target.checked) row.classList.add('done'); else row.classList.remove('done');
+    try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(err) {}
+    refresh();
+  });
+
+  refresh();
+})();
+</script>
+
+</body>
+</html>
